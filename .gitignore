@@ -1,0 +1,21 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE / editors ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Large media & presentation binaries ----
+*.mp4
+*.mov
+*.avi
+*.pptx
+*.ppt
+*.key
+
+# ---- Deliverables (kept private, not shared) ----
+BigData_Boundary_Deck.pptx
+BigData_Boundary_Deck.mp4
+BigData_Boundary_Script.docx
